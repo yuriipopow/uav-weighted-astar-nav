@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+project(ardupilot_plugin_only CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(gz-cmake3 REQUIRED)
+gz_find_package(gz-sim8 REQUIRED)
+find_package(RapidJSON REQUIRED)
+set(SRC "" CACHE PATH "Path to the ardupilot_gazebo sources")
+add_library(ArduPilotPlugin SHARED
+  ${SRC}/src/ArduPilotPlugin.cc ${SRC}/src/SocketUDP.cc ${SRC}/src/Util.cc)
+target_include_directories(ArduPilotPlugin PRIVATE ${SRC}/include)
+target_link_libraries(ArduPilotPlugin PRIVATE gz-sim8::gz-sim8)
+install(TARGETS ArduPilotPlugin DESTINATION lib)

@@ -1,0 +1,6 @@
+scenario:
+  ros__parameters:
+    obstacle: dynamic
+    dynamic_waypoint: 2
+    dynamic_delay: 1.0
+    dynamic_distance: 1.3

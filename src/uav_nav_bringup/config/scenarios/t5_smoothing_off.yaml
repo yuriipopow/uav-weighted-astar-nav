@@ -1,0 +1,3 @@
+planner:
+  ros__parameters:
+    smoothing: "off"

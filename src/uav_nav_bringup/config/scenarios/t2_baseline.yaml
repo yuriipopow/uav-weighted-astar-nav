@@ -1,0 +1,3 @@
+scenario:
+  ros__parameters:
+    obstacle: none

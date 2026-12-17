@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>uav_nav_bringup</name>
+  <version>1.0.0</version>
+  <description>Світ, модель дрона, конфігурації та запуск системи навігації БпЛА.</description>
+  <maintainer email="student@example.com">Yurii Popov</maintainer>
+  <license>GPL-3.0-only</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>micro_ros_agent</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>uav_nav</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

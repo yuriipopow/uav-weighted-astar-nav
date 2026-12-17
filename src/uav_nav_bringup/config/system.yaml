@@ -1,0 +1,65 @@
+mission_manager:
+  ros__parameters:
+    altitude: 1.5
+    altitude_tolerance: 0.15
+    hold_time: 1.0
+    stopped_speed: 0.1
+    command_retry: 2.0
+    ready_timeout: 180.0
+    arm_timeout: 60.0
+    takeoff_timeout: 30.0
+    plan_timeout: 15.0
+    leg_timeout: 120.0
+    landing_timeout: 60.0
+    mission_timeout: 600.0
+
+planner:
+  ros__parameters:
+    unknown_penalty: 2.0
+    occupied_threshold: 65
+    map_margin: 1.0
+    escape_distance: 0.6
+    blocked_tolerance: 0.1
+    overlay_range: 4.0
+    overlay_min_hits: 2
+    check_rate: 5.0
+    retry_interval: 1.0
+
+path_follower:
+  ros__parameters:
+    rate: 20.0
+    altitude: 1.5
+    altitude_gain: 0.8
+    max_vertical_speed: 0.3
+    min_speed: 0.12
+    approach_gain: 0.6
+    corner_gain: 0.8
+    lookahead: 0.4
+    acceleration: 0.5
+    stop_distance: 0.4
+    slowdown_distance: 0.9
+    sector_half_width: 0.6
+    scan_timeout: 1.0
+
+safety_monitor:
+  ros__parameters:
+    critical_distance: 0.25
+    critical_count: 3
+    odometry_timeout: 1.0
+    scan_timeout: 1.0
+    map_timeout: 5.0
+    tf_timeout: 1.0
+    autopilot_timeout: 3.0
+
+scenario:
+  ros__parameters:
+    obstacle: none
+    size: 0.4
+    height: 3.0
+    drone_margin: 1.0
+    target_margin: 0.8
+
+mission_logger:
+  ros__parameters:
+    rate: 10.0
+    airborne_altitude: 0.5

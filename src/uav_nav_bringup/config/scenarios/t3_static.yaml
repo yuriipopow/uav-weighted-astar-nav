@@ -1,0 +1,4 @@
+scenario:
+  ros__parameters:
+    obstacle: static
+    static_position: [6.2, 2.2]

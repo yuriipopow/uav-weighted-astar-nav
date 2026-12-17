@@ -1,0 +1,14 @@
+mission_manager:
+  ros__parameters:
+    route: [5.8, -1.1, 8.2, -0.1, 7.0, 1.4, 5.2, 0.5, 4.0, -0.4]
+    waypoint_tolerance: 0.2
+
+planner:
+  ros__parameters:
+    algorithm: C
+    clearance: 0.5
+    smoothing: converge
+
+path_follower:
+  ros__parameters:
+    max_speed: 0.5
